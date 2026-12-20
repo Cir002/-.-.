@@ -1,0 +1,124 @@
+body {
+    background-color: #176B3A;
+    color: white;
+    font-family: Arial, sans-serif;
+    margin: 20px;
+}
+
+/* Логотип */
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 25px;
+}
+
+.logo-link {
+    color: white;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.logo-icon {
+    background-color: #E7C75B;
+    color: #176B3A;
+    font-size: 28px;
+    font-weight: bold;
+    padding: 15px;
+}
+
+.logo-name {
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.logo-vip {
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.logo-description {
+    font-size: 12px;
+}
+
+/* Заголовки */
+h1, h2, h3 {
+    color: #E7C75B;
+}
+
+/* Текст */
+p {
+    color: white;
+}
+
+/* Таблица */
+table {
+    border-collapse: collapse;
+    background-color: white;
+    color: black;
+}
+
+th, td {
+    border: 1px solid black;
+    padding: 10px;
+    color: black;
+    background-color: white;
+}
+
+th {
+    font-weight: bold;
+}
+
+/* Каталог фотографий */
+.catalog {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    margin-top: 25px;
+}
+
+.tractor {
+    width: 100%;
+    max-width: 500px;
+    text-align: center;
+}
+
+.tractor h3 {
+    color: #E7C75B;
+    margin-bottom: 10px;
+}
+
+.tractor img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+}
+
+/* Ссылки */
+a {
+    color: #E7C75B;
+    font-weight: bold;
+}
+
+/* Аудио */
+audio {
+    display: block;
+    max-width: 100%;
+    margin: 10px 0 25px;
+}
+
+/* Скрытые блоки */
+.hidden {
+    display: none;
+}
+
+/* Секретная фотография котика */
+.secret-cat {
+    display: block;
+    width: 100%;
+    max-width: 450px;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-top: 15px;
+}

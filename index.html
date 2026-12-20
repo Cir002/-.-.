@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Челядинский МТС VIP</title>
+    <link rel="stylesheet" href="test.css">
+</head>
+<body>
+
+    <!-- Логотип -->
+    <a href="#" class="logo-link" onclick="show('logo-info'); return false;">
+        <div class="logo">
+            <div class="logo-icon">ЧМ</div>
+            <div>
+                <div class="logo-name">ЧЕЛЯДИНСКИЙ</div>
+                <div class="logo-vip">МТС VIP</div>
+                <div class="logo-description">МАШИНО-ТРАКТОРНЫЙ САЛОН</div>
+            </div>
+        </div>
+    </a>
+
+    <!-- Секретная информация -->
+    <div id="logo-info" class="hidden">
+        <h2>⚠️ ОСТОРОЖНО!</h2>
+        <p>Не надо связываться с семьёй Чляпинских.</p>
+        <p>За ними стоит очень серьёзный котик.</p>
+        <img class="secret-cat" src="kot.jpg" alt="Очень серьёзный котик">
+    </div>
+
+    <h1>Добро пожаловать в наш салон!</h1>
+
+    <!-- О салоне -->
+    <h2>О салоне</h2>
+
+    <p>
+        Добро пожаловать в Челядинский машино-тракторный салон!
+
+        Мы продаём тракторы и не только. Выбирайте только нас.
+        Всё, что вам нужно, есть у нас. И если мы говорим
+        «всё», то это значит ВСЁ! Не задавайте лишних вопросов —
+        просто знайте, что у нас найдётся всё необходимое.
+        А если чего-то нет в каталоге, возможно, мы сможем
+        с вами договориться, и совсем скоро это появится
+        в нашем ассортименте.
+    </p>
+
+    <p>
+        Наш салон уже целый век принадлежит семье Челядинских
+        и передаётся из поколения в поколение. Никто точно
+        не знает, с чего начиналось их состояние и каким
+        образом семье удалось построить такую империю.
+        Но одно известно наверняка: Челядинские своего
+        не упускают, а семейные традиции здесь чтят
+        особенно строго.
+    </p>
+
+    <!-- Каталог -->
+    <h2>Наш каталог</h2>
+
+    <table>
+        <tr>
+            <th>Название</th>
+            <th>Цена</th>
+        </tr>
+        <tr>
+            <td>Трактор. Синяя вода</td>
+            <td>1 850 000</td>
+        </tr>
+        <tr>
+            <td>Трактор. Зелёная трава</td>
+            <td>7 200 000</td>
+        </tr>
+        <tr>
+            <td>Трактор. Красный огонь</td>
+            <td>4 500 000</td>
+        </tr>
+        <tr>
+            <td>Lamborghini</td>
+            <td>32 000 000</td>
+        </tr>
+    </table>
+
+    <!-- Фотографии продукции -->
+    <h2>Наша продукция</h2>
+
+    <div class="catalog">
+
+        <div class="tractor">
+            <h3>Трактор. Синяя вода</h3>
+            <img src="https://www.tm44.ru/images/32.jpg" alt="Трактор Синяя вода">
+        </div>
+
+        <div class="tractor">
+            <h3>Трактор. Зелёная трава</h3>
+            <img src="https://www.deere.com/assets/images/common/campaigns/world-ag-expo/slider-block/r4x002522-rrd-645x601.jpg" alt="Трактор Зелёная трава">
+        </div>
+
+        <div class="tractor">
+            <h3>Трактор. Красный огонь</h3>
+            <img src="https://ecdn6.globalso.com/public/img/2025-09-29/3981135894_1.png" alt="Трактор Красный огонь">
+        </div>
+
+        <div class="tractor">
+            <h3>Lamborghini</h3>
+            <img src="https://cheetahwrap.com/cdn/shop/files/Screenshot_2024-07-23_at_12.12.23_41f6fe0e-169b-4e92-a098-84f592a1dcbf.png?v=1742825038&width=2261" alt="Lamborghini">
+        </div>
+
+    </div>
+
+    <!-- Видео продукции -->
+    <h2>Видео продукции</h2>
+
+    <p>Музыкальный обзор нашего главного синего трактора:</p>
+
+    <p>
+        <a href="https://rutube.ru/video/04945c72304fc550c86004d6c8cd35ab/" target="_blank">
+            СМОТРЕТЬ ВИДЕО 🚜
+        </a>
+    </p>
+
+    <!-- Видео-реклама салона -->
+    <h2>Видео-реклама салона</h2>
+
+    <h3>Оценка нашей продукции</h3>
+    <p>Музыкальная оценка нашего салона от довольной покупательницы.</p>
+
+    <audio controls>
+        <source src="kabriolet.mp3" type="audio/mpeg">
+Ваш браузер не поддерживает аудио.
+    </audio>
+
+    <h3>Проверка на прочность</h3>
+    <p>Наша техника настолько прочная, что ей не страшны никакие испытания!</p>
+
+    <audio controls>
+        <source src="kamen.mp3" type="audio/mpeg">
+        Ваш браузер не поддерживает аудио.
+    </audio>
+
+    <!-- JavaScript для секретного логотипа -->
+    <script>
+        function show(name) {
+            var elem = document.getElementById(name);
+
+            if (elem) {
+                elem.style.display = "block";
+            }
+        }
+    </script>
+
+</body>
+</html>
